@@ -12,5 +12,6 @@
 ## Запуск локально
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/yourusername/name-generator.git
+   git clone https://github.com/80e80da/HW_AI_in_economics_web-service
+
    cd name-generator
